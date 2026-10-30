@@ -18,7 +18,7 @@ Looking for a **fast, reliable, and secure** VPN that works flawlessly in China?
 ---
 
 ## 🚀 How to Get Started?
-1️⃣ Visit the official website: [ViewTurbo](https://viewturbo.github.io/web) 🌐  
+1️⃣ Visit the official website: [ViewTurbo](https://viewturbo.net) 🌐  
 2️⃣ Download and install the app 📥  
 3️⃣ Connect to a server and enjoy unrestricted internet! 🎉  
 
@@ -34,4 +34,4 @@ Unlike other VPNs that struggle to bypass China's censorship, **ViewTurbo is bui
 ## 🏆 Join Thousands of Satisfied Users!
 Join the growing community of **ViewTurbo users** who enjoy fast, secure, and reliable internet access in China. 🌟
 
-🔗 [Get Started Now!](https://viewturbo.github.io/web) 🚀
+🔗 [Get Started Now!](https://viewturbo.net) 🚀
